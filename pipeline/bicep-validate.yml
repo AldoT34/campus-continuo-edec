@@ -1,0 +1,24 @@
+name: Validación de Infraestructura Bicep
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'infra/**'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'infra/**'
+
+jobs:
+  validate-bicep:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Compilar y analizar Bicep (Lint)
+        run: |
+          az bicep build --file infra/main.bicep
+          az bicep build-params --file infra/dev.bicepparam
+          az bicep build-params --file infra/prod.bicepparam
