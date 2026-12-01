@@ -68,3 +68,4 @@ module governance 'modules/governance.bicep' = {
     serviceBusNamespace: servicebus.outputs.serviceBusNamespace
   }
 }
+
