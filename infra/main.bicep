@@ -29,8 +29,6 @@ module observability 'modules/observability.bicep' = {
 }
 
 
-}
-
 module storage 'modules/storage.bicep' = {
   name: 'deploy-storage-${environment}'
   params: {
