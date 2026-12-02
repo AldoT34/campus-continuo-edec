@@ -19,7 +19,17 @@ param tags object = {
 
 module observability 'modules/observability.bicep' = {
   name: 'deploy-observability-${environment}'
+  params: { module observability 'modules/observability.bicep' = {
+  name: 'deploy-observability-${environment}'
   params: {
+    location: location
+    projectPrefix: projectPrefix
+    environment: environment
+    tags: tags
+    serviceBusNamespaceId: servicebus.outputs.serviceBusNamespaceId
+  }
+}
+
     location: location
     projectPrefix: projectPrefix
     environment: environment
