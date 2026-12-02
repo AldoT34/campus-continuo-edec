@@ -19,8 +19,6 @@ param tags object = {
 
 module observability 'modules/observability.bicep' = {
   name: 'deploy-observability-${environment}'
-  params: { module observability 'modules/observability.bicep' = {
-  name: 'deploy-observability-${environment}'
   params: {
     location: location
     projectPrefix: projectPrefix
@@ -30,11 +28,7 @@ module observability 'modules/observability.bicep' = {
   }
 }
 
-    location: location
-    projectPrefix: projectPrefix
-    environment: environment
-    tags: tags
-  }
+
 }
 
 module storage 'modules/storage.bicep' = {
