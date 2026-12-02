@@ -52,3 +52,4 @@ resource subNotificaciones 'Microsoft.ServiceBus/namespaces/topics/subscriptions
 }
 
 output serviceBusNamespace string = serviceBusNamespace.name
+output serviceBusNamespaceId string = serviceBusNamespace.id
