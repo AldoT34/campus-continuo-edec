@@ -17,6 +17,6 @@ Diseño e implementación de una solución mínima viable en Microsoft Azure par
 
 ## Estado de Entregables
 * [x] **Semana 1:** Descubrimiento, arquitectura, matriz de decisiones y 5 ADRs.
-* [ ] **Semana 2:** Infraestructura como código en Bicep y gobierno.
-* [ ] **Semana 3:** Observabilidad, alertas y pruebas de resiliencia.
-* [ ] **Semana 4:** Auditoría de seguridad, FinOps y defensa final.
+* [x] **Semana 2:** Infraestructura como código en Bicep y gobierno.
+* [x] **Semana 3:** Observabilidad, alertas y pruebas de resiliencia.
+* [x] **Semana 4:** Auditoría de seguridad, FinOps y defensa final.
